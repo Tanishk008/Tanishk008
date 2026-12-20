@@ -9,7 +9,7 @@
 ---
 
 
-<p align="left">
+<p align="left"> 
   <img src="https://komarev.com/ghpvc/?username=Tanishk008" alt="Profile Views" />
 </p>
 
